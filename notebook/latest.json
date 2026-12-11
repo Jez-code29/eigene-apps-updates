@@ -1,0 +1,13 @@
+﻿{
+    "version":  "1.0.0",
+    "zip":  "https://raw.githubusercontent.com/Jez-code29/eigene-apps-updates/main/notebook/notebook-1.0.0.zip",
+    "sha256":  "f9c5c3316b7c2ca32168702669b1b211d3da573bdb9f816880092c22daccc739",
+    "notes":  {
+                  "en":  [
+                             "First version: text projects with colours, instant switching and automatic saving."
+                         ],
+                  "de":  [
+                             "Erste Version: Text-Projekte mit Farben, sofortigem Wechseln und automatischem Speichern."
+                         ]
+              }
+}
