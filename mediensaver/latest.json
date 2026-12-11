@@ -1,0 +1,17 @@
+﻿{
+    "version":  "1.1.0",
+    "zip":  "https://raw.githubusercontent.com/Jez-code29/eigene-apps-updates/main/mediensaver/mediensaver-1.1.0.zip",
+    "sha256":  "2acc81299c3dab4544a49ed817f884fca57e1f5c9c68bcf961935df81269939d",
+    "notes":  {
+                  "en":  [
+                             "English and German interface with a language switch.",
+                             "New settings dialog with update log, update check and update button.",
+                             "Automatic updates and a setup file to share the app."
+                         ],
+                  "de":  [
+                             "Englische und deutsche OberflÃ¤che mit Sprachwechsel.",
+                             "Neue Einstellungen mit Update-Log, Update-Suche und Update-Button.",
+                             "Automatische Updates und eine Setup-Datei zum Weitergeben."
+                         ]
+              }
+}
