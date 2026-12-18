@@ -1,13 +1,15 @@
 {
-  "version": "1.3.0",
-  "zip": "https://raw.githubusercontent.com/Jez-code29/eigene-apps-updates/main/claudehome/claudehome-1.3.0.zip",
-  "sha256": "756ad043978d80f489f63b91fe0c43b700beb198a79c7dcd25ef5659bc845ce3",
+  "version": "1.8.0",
+  "zip": "https://raw.githubusercontent.com/Jez-code29/eigene-apps-updates/main/claudehome/claudehome-1.8.0.zip",
+  "sha256": "614cc19e54bb72fc123ac471ecf0456a718ae107fd6138c4f344ded7dc4387b8",
   "notes": {
     "en": [
-      "The taskbar shows the Claude Home logo instead of the Electron atom"
+      "Chats: channels from Claude Desktop (like “Work”) are listed and open in Desktop; new channels show up by themselves",
+      "Chats: a tab you are not in turns green while one of its chats works; inside the tab, the working chat keeps its green light until it is done"
     ],
     "de": [
-      "Die Taskleiste zeigt das Claude-Home-Logo statt des Electron-Atoms"
+      "Chats: Kanäle aus Claude Desktop (wie „Work“) stehen in der Liste und öffnen in Desktop; neue Kanäle erscheinen von selbst",
+      "Chats: ein Tab, in dem du gerade nicht bist, wird grün, solange einer seiner Chats arbeitet; im Tab behält der arbeitende Chat sein grünes Licht, bis er fertig ist"
     ]
   }
 }
