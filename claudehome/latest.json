@@ -1,29 +1,13 @@
 {
-  "version": "1.1.0",
-  "zip": "https://raw.githubusercontent.com/Jez-code29/eigene-apps-updates/main/claudehome/claudehome-1.1.0.zip",
-  "sha256": "19cdb13d9433f129ab5d32818d7b862166fbc5b9f224162ab42bf62afdec28df",
+  "version": "1.3.0",
+  "zip": "https://raw.githubusercontent.com/Jez-code29/eigene-apps-updates/main/claudehome/claudehome-1.3.0.zip",
+  "sha256": "756ad043978d80f489f63b91fe0c43b700beb198a79c7dcd25ef5659bc845ce3",
   "notes": {
     "en": [
-      "Delete notes (with Undo) and give them any colour you like",
-      "Smoother: only the part that changed is redrawn, no more flickering counters",
-      "Better tour: your real numbers, a light on each part of the app, preview of the hands-off notice",
-      "Limit forecast: when you reach the 5-hour limit at your current pace",
-      "Alerts at 90 % and when the 5-hour limit resets (can be switched off)",
-      "Quick note from anywhere with Ctrl+Alt+N",
-      "Copy a whole chat as text",
-      "Sending into Claude Desktop also works when Desktop is in another mode (Chat / Cowork / Code)",
-      "Only one Claude Home window, always; versions now have two numbers"
+      "The taskbar shows the Claude Home logo instead of the Electron atom"
     ],
     "de": [
-      "Notizen löschen (mit Rückgängig) und in jeder Farbe einfärben",
-      "Ruhiger: nur der Teil, der sich ändert, wird neu gezeichnet, kein Flackern der Zähler mehr",
-      "Bessere Tour: deine echten Zahlen, Licht auf jeden App-Teil, Vorschau des „Nichts anfassen“-Hinweises",
-      "Limit-Prognose: wann du beim aktuellen Tempo das 5-Stunden-Limit erreichst",
-      "Hinweise bei 90 % und wenn das 5-Stunden-Limit zurückgesetzt ist (abschaltbar)",
-      "Schnelle Notiz von überall mit Strg+Alt+N",
-      "Ganzen Chat als Text kopieren",
-      "Senden in Claude Desktop klappt auch, wenn Desktop in einem anderen Modus ist (Chat / Cowork / Code)",
-      "Immer nur ein Claude-Home-Fenster; Versionen haben jetzt zwei Zahlen"
+      "Die Taskleiste zeigt das Claude-Home-Logo statt des Electron-Atoms"
     ]
   }
 }
