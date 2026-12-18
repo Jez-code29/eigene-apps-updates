@@ -1,15 +1,17 @@
 {
-  "version": "1.9.0",
-  "zip": "https://raw.githubusercontent.com/Jez-code29/eigene-apps-updates/main/claudehome/claudehome-1.9.0.zip",
-  "sha256": "f2dc4f22c22cf820c0b077a188f1a8abcd15fc4194b689f0934a47bfee7be44d",
+  "version": "1.10.0",
+  "zip": "https://raw.githubusercontent.com/Jez-code29/eigene-apps-updates/main/claudehome/claudehome-1.10.0.zip",
+  "sha256": "6c9159799f290776f7bf2ae40cf0c1c3af3f952149559d6fb121eb992d9eddc8",
   "notes": {
     "en": [
-      "Chats: normal chats that are still working (like a long research answer) now show the green light, and say they appear once Claude is done",
-      "Fix: some of Claude Desktop's newer saved data could not be read, so a few chats stayed empty"
+      "Sounds: a short tone when your 5-hour or weekly limit resets, and when one of them is almost full (90 %). Switch them off or play them in Settings",
+      "Alerts now cover the weekly limit too",
+      "Chats: an empty chat tells you to open it in Claude Desktop and that it can take a few seconds to show up here"
     ],
     "de": [
-      "Chats: normale Chats, die noch arbeiten (z. B. eine lange Recherche), zeigen jetzt das grüne Licht und sagen, dass sie erscheinen, sobald Claude fertig ist",
-      "Fix: manche neueren Daten von Claude Desktop konnten nicht gelesen werden, darum blieben einzelne Chats leer"
+      "Töne: ein kurzer Ton, wenn dein 5-Stunden- oder Wochenlimit zurückgesetzt wird und wenn eins davon fast voll ist (90 %). In den Einstellungen abschaltbar und zum Anhören",
+      "Hinweise gelten jetzt auch für das Wochenlimit",
+      "Chats: ein leerer Chat sagt dir, dass du ihn in Claude Desktop öffnen sollst und dass es ein paar Sekunden dauern kann, bis er hier erscheint"
     ]
   }
 }
