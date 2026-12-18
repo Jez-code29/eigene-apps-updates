@@ -1,15 +1,15 @@
 {
-  "version": "1.8.0",
-  "zip": "https://raw.githubusercontent.com/Jez-code29/eigene-apps-updates/main/claudehome/claudehome-1.8.0.zip",
-  "sha256": "614cc19e54bb72fc123ac471ecf0456a718ae107fd6138c4f344ded7dc4387b8",
+  "version": "1.9.0",
+  "zip": "https://raw.githubusercontent.com/Jez-code29/eigene-apps-updates/main/claudehome/claudehome-1.9.0.zip",
+  "sha256": "f2dc4f22c22cf820c0b077a188f1a8abcd15fc4194b689f0934a47bfee7be44d",
   "notes": {
     "en": [
-      "Chats: channels from Claude Desktop (like “Work”) are listed and open in Desktop; new channels show up by themselves",
-      "Chats: a tab you are not in turns green while one of its chats works; inside the tab, the working chat keeps its green light until it is done"
+      "Chats: normal chats that are still working (like a long research answer) now show the green light, and say they appear once Claude is done",
+      "Fix: some of Claude Desktop's newer saved data could not be read, so a few chats stayed empty"
     ],
     "de": [
-      "Chats: Kanäle aus Claude Desktop (wie „Work“) stehen in der Liste und öffnen in Desktop; neue Kanäle erscheinen von selbst",
-      "Chats: ein Tab, in dem du gerade nicht bist, wird grün, solange einer seiner Chats arbeitet; im Tab behält der arbeitende Chat sein grünes Licht, bis er fertig ist"
+      "Chats: normale Chats, die noch arbeiten (z. B. eine lange Recherche), zeigen jetzt das grüne Licht und sagen, dass sie erscheinen, sobald Claude fertig ist",
+      "Fix: manche neueren Daten von Claude Desktop konnten nicht gelesen werden, darum blieben einzelne Chats leer"
     ]
   }
 }
