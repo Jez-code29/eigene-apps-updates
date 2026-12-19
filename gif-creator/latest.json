@@ -1,0 +1,13 @@
+﻿{
+    "version":  "1.0.0",
+    "zip":  "https://raw.githubusercontent.com/Jez-code29/eigene-apps-updates/main/gif-creator/gif-creator-1.0.0.zip",
+    "sha256":  "36db8159bf6b0f414ed5662f4303e08c9f86b5271f9bde2699a8caa83eeacaed",
+    "notes":  {
+                  "en":  [
+                             "First version: turn an MP4 video into a GIF, preview it, save it or copy it for Discord."
+                         ],
+                  "de":  [
+                             "Erste Version: MP4-Video in ein GIF umwandeln, ansehen, speichern oder fÃ¼r Discord kopieren."
+                         ]
+              }
+}
