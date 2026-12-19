@@ -1,13 +1,19 @@
 ﻿{
-    "version":  "1.0.0",
-    "zip":  "https://raw.githubusercontent.com/Jez-code29/eigene-apps-updates/main/notebook/notebook-1.0.0.zip",
-    "sha256":  "f9c5c3316b7c2ca32168702669b1b211d3da573bdb9f816880092c22daccc739",
+    "version":  "2.0.0",
+    "zip":  "https://raw.githubusercontent.com/Jez-code29/eigene-apps-updates/main/notebook/notebook-2.0.0.zip",
+    "sha256":  "4fe5a8fa1d9858b6c603e2d7eddb1c5ff982a4e07e84b831963081d661958254",
     "notes":  {
                   "en":  [
-                             "First version: text projects with colours, instant switching and automatic saving."
+                             "Now a real Windows app: starts instantly, no browser window and no background server.",
+                             "New look.",
+                             "Language switch moved into the settings (flags).",
+                             "Same data file as before, still shared with Claude Home."
                          ],
                   "de":  [
-                             "Erste Version: Text-Projekte mit Farben, sofortigem Wechseln und automatischem Speichern."
+                             "Jetzt eine richtige Windows-App: startet sofort, kein Browserfenster und kein Hintergrund-Server mehr.",
+                             "Neues Aussehen.",
+                             "Sprachwechsel in die Einstellungen verschoben (Flaggen).",
+                             "Gleiche Datendatei wie vorher, weiterhin mit Claude Home geteilt."
                          ]
               }
 }
