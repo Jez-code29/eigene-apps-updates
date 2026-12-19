@@ -1,15 +1,13 @@
 ﻿{
-    "version":  "1.0.0",
-    "zip":  "https://raw.githubusercontent.com/Jez-code29/eigene-apps-updates/main/text-to-speech/text-to-speech-1.0.0.zip",
-    "sha256":  "0f0c274d549a2e73d5e644b45c0fe7a7afed8fbbf8e597772355945856f725ac",
+    "version":  "1.0.1",
+    "zip":  "https://raw.githubusercontent.com/Jez-code29/eigene-apps-updates/main/text-to-speech/text-to-speech-1.0.1.zip",
+    "sha256":  "cbedf6a7adbcb4faef6aded7cba47cf696a1eca8c35cdb60aadf92e59f6b4c08",
     "notes":  {
                   "en":  [
-                             "First version: type a text and have it spoken in the US English voice Joey. The audio goes to a virtual microphone device (for Discord) and optionally to your headphones.",
-                             "Volume, other US voices, history of spoken texts, Ctrl+Enter to speak."
+                             "Works out of the box with the Voicemod virtual device that is already on the PC: the app picks it and shows the exact microphone name to choose in Discord."
                          ],
                   "de":  [
-                             "Erste Version: Text eintippen und in der US-englischen Stimme Joey sprechen lassen. Der Ton geht auf ein virtuelles Mikrofon-Gerät (für Discord) und optional auf deine Kopfhörer.",
-                             "Lautstärke, weitere US-Stimmen, Verlauf der gesprochenen Texte, Strg+Enter zum Sprechen."
+                             "Funktioniert direkt mit dem schon vorhandenen virtuellen Voicemod-Gerät: Die App wählt es aus und zeigt den genauen Mikrofon-Namen für Discord."
                          ]
               }
 }
