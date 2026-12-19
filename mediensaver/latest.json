@@ -1,13 +1,15 @@
 ﻿{
-    "version":  "1.1.1",
-    "zip":  "https://raw.githubusercontent.com/Jez-code29/eigene-apps-updates/main/mediensaver/mediensaver-1.1.1.zip",
-    "sha256":  "1eac8abc8be8ad2577730e51bbd913ec9452da219798ad72682c9a9d8537ba24",
+    "version":  "2.0.0",
+    "zip":  "https://raw.githubusercontent.com/Jez-code29/eigene-apps-updates/main/mediensaver/mediensaver-2.0.0.zip",
+    "sha256":  "073584f56770bfb18685eb4dd25e7772156932e8ab2c0b49f4dd6122919d8d7b",
     "notes":  {
                   "en":  [
-                             "Updates now come from the online update server."
+                             "Now a real Windows app: opens fast, no browser needed.",
+                             "New: TikTok and Instagram videos, and direct MP3 links.",
+                             "New look. Language switch (flags) moved to the settings."
                          ],
                   "de":  [
-                             "Updates kommen jetzt vom Online-Update-Server."
+                             "Jetzt eine echte Windows-App: startet schnell, kein Browser nÃ¶tig. Neu: TikTok- und Instagram-Videos sowie direkte MP3-Links. Neues Design. Der Sprachwechsel (Flaggen) ist jetzt in den Einstellungen."
                          ]
               }
 }
