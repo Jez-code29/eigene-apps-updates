@@ -1,0 +1,15 @@
+﻿{
+    "version":  "1.0.0",
+    "zip":  "https://raw.githubusercontent.com/Jez-code29/eigene-apps-updates/main/text-to-speech/text-to-speech-1.0.0.zip",
+    "sha256":  "0f0c274d549a2e73d5e644b45c0fe7a7afed8fbbf8e597772355945856f725ac",
+    "notes":  {
+                  "en":  [
+                             "First version: type a text and have it spoken in the US English voice Joey. The audio goes to a virtual microphone device (for Discord) and optionally to your headphones.",
+                             "Volume, other US voices, history of spoken texts, Ctrl+Enter to speak."
+                         ],
+                  "de":  [
+                             "Erste Version: Text eintippen und in der US-englischen Stimme Joey sprechen lassen. Der Ton geht auf ein virtuelles Mikrofon-Gerät (für Discord) und optional auf deine Kopfhörer.",
+                             "Lautstärke, weitere US-Stimmen, Verlauf der gesprochenen Texte, Strg+Enter zum Sprechen."
+                         ]
+              }
+}
