@@ -1,13 +1,13 @@
 ﻿{
-    "version":  "1.0.1",
-    "zip":  "https://raw.githubusercontent.com/Jez-code29/eigene-apps-updates/main/text-to-speech/text-to-speech-1.0.1.zip",
-    "sha256":  "cbedf6a7adbcb4faef6aded7cba47cf696a1eca8c35cdb60aadf92e59f6b4c08",
+    "version":  "1.1.0",
+    "zip":  "https://raw.githubusercontent.com/Jez-code29/eigene-apps-updates/main/text-to-speech/text-to-speech-1.1.0.zip",
+    "sha256":  "fab2e70333a758ba24c46968729c3c6a8a754ff67833a197f4fb49fc4b4bdfed",
     "notes":  {
                   "en":  [
-                             "Works out of the box with the Voicemod virtual device that is already on the PC: the app picks it and shows the exact microphone name to choose in Discord."
+                             "New: your real microphone is mixed into the virtual mic together with Joey, so in Discord you pick just one input and people hear you and Joey. Choose the microphone in the app."
                          ],
                   "de":  [
-                             "Funktioniert direkt mit dem schon vorhandenen virtuellen Voicemod-Gerät: Die App wählt es aus und zeigt den genauen Mikrofon-Namen für Discord."
+                             "Neu: Dein echtes Mikrofon wird zusammen mit Joey ins virtuelle Mikro gemischt. In Discord wählst du nur einen Eingang, und alle hören dich und Joey. Das Mikrofon wählst du in der App."
                          ]
               }
 }
